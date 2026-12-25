@@ -1,0 +1,21 @@
+=== TITANIC PASSENGER SURVIVAL STUDY ===
+Total Passengers: 891
+Overall Survival Rate: 38.38%
+Missing Values Before Cleaning: {'survived': 0, 'pclass': 0, 'sex': 0, 'age': 177, 'sibsp': 0, 'parch': 0, 'fare': 0, 'embarked': 2}
+
+--- Survival Rate by Sex (%) ---
+sex
+female    74.20
+male      18.89
+
+--- Survival Rate by Passenger Class (%) ---
+pclass
+1    62.96
+2    47.28
+3    24.24
+
+--- Model Evaluation ---
+Model: Logistic Regression | Accuracy: 80.34% | Precision: 0.762 | Recall: 0.706 | F1: 0.733
+Model: Gaussian Naive Bayes | Accuracy: 81.46% | Precision: 0.761 | Recall: 0.750 | F1: 0.756
+
+Best Model: Gaussian Naive Bayes (81.46%)
